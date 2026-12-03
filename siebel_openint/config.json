@@ -3,7 +3,7 @@
     "siebel": {
       "useCG": true,
       "cg-url": "https://siebel-cgw.siebel.svc.cluster.local:4430/siebel/v1.0/cloudgateway",
-      "loginpath": "/siebel/app/ecommunications_sso/esn"
+      "loginpath": "/siebel/app/ecommunications/enu"
     },
     "baseURL": "https://10.1.4.249",
     "context": "",

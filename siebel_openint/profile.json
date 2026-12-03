@@ -135,7 +135,7 @@
   "ConfigParam": {
     "Applications": [
       {
-        "Name": "ecommunications_sso",
+        "Name": "ecommunications",
         "Language": "enu",
         "ObjectManager": "eCommunicationsObjMgr_enu",
         "MaxTasks": 20,
@@ -149,7 +149,7 @@
         }
       },
       {
-        "Name": "eai_sso",
+        "Name": "eai",
         "Language": "enu",
         "ObjectManager": "EAIObjMgr_enu",
         "MaxTasks": 20,
