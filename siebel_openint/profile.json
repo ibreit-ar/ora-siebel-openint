@@ -136,11 +136,11 @@
     "Applications": [
       {
         "Name": "ecommunications_sso",
-        "Language": "esn",
-        "ObjectManager": "eCommunicationsObjMgrSSO_esn",
+        "Language": "enu",
+        "ObjectManager": "eCommunicationsObjMgr_enu",
         "MaxTasks": 20,
         "AuthenticationProperties": {
-          "UserSpec": "X-Siebel-User",
+          "UserSpec": "SBL_REMOTE_USER",
           "TrustToken": "Guest22__Aa",
           "SingleSignOn": true,
           "AnonUserName": "SADMIN",
@@ -150,11 +150,11 @@
       },
       {
         "Name": "eai_sso",
-        "Language": "esn",
-        "ObjectManager": "EAIObjMgrSSO_esn",
+        "Language": "enu",
+        "ObjectManager": "EAIObjMgr_enu",
         "MaxTasks": 20,
         "AuthenticationProperties": {
-          "UserSpec": "X-Siebel-User",
+          "UserSpec": "SBL_REMOTE_USER",
           "TrustToken": "Guest22__Aa",
           "SingleSignOn": true,
           "AnonUserName": "SADMIN",
@@ -167,10 +167,10 @@
       "MaxConnections": 20,
       "RESTAuthenticationProperties": {
         "AnonUserName": "SADMIN",
-        "UserSpec": "X-Siebel-User",
+        "UserSpec": "SBL_REMOTE_USER",
         "TrustToken": "Guest22__Aa"
       },
-      "ObjectManager": "EAIObjMgrSSO_esn"
+      "ObjectManager": "EAIObjMgr_enu"
     }
   }
 }
