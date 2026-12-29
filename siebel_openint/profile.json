@@ -8,7 +8,7 @@
               "resource-path": "keystore_client.jks"
             },
             "type": "JKS",
-            "passphrase": "siebel",
+            "passphrase": "${GCM=0bp/2P6WJVAW+u+Fav+qvfgxbVX1eQV3VfE8j83xSe3AsVFNoGoLcrAn7r6dNT2MAq8=}",
             "key": {
               "alias": "siebel"
             }
@@ -24,7 +24,7 @@
               "resource-path": "truststore.jks"
             },
             "type": "JKS",
-            "passphrase": "siebel",
+            "passphrase": "${GCM=0bp/2P6WJVAW+u+Fav+qvfgxbVX1eQV3VfE8j83xSe3AsVFNoGoLcrAn7r6dNT2MAq8=}",
             "trust-store": true
           }
         },
@@ -34,7 +34,7 @@
               "resource-path": "keystore.jks"
             },
             "type": "JKS",
-            "passphrase": "siebel",
+            "passphrase": "${GCM=0bp/2P6WJVAW+u+Fav+qvfgxbVX1eQV3VfE8j83xSe3AsVFNoGoLcrAn7r6dNT2MAq8=}",
             "key": {
               "alias": "siebel"
             }
@@ -70,9 +70,6 @@
     },
     "security": {
       "enabled": true,
-      "config": {
-        "require-encryption": false
-      },
       "providers": [
         {
           "abac": {
@@ -84,7 +81,7 @@
           "oidc": {
             "identity-uri": "https://idcs-3d129057fdf94349a1161fbd8e0d03bc.identity.oraclecloud.com",
             "client-id": "35dcb3008fff4eb093a28b6524e0e147",
-            "client-secret": "idcscs-c4c5c110-d472-4e63-93dc-b09b1effc7bc",
+            "client-secret": "${GCM=qFRQSalQasg1GB/182lnkX1VRNV5wq3oAmdvJv4OrvoJisoZ3FHFXzDPf01RXngICyem8wj7jz574Az+aGEyUjauQ+Qc623lDhWHvoibtEA/ZqbMRiA7}",
             "audience": "https://comms-b2c-lab/",
             "server-type": "idcs",
             "redirect": false,
@@ -141,7 +138,7 @@
         "MaxTasks": 20,
         "AuthenticationProperties": {
           "UserSpec": "SBL_REMOTE_USER",
-          "TrustToken": "Guest22__Aa",
+          "TrustToken": "${GCM=sStTSiNB+50nAe9RM7MJp3NyxMN3QQjybFDSo0XqsP/FSC2cZUxEMHxAe7tJbgA8tnakFuUmkg==}",
           "SingleSignOn": true,
           "AnonUserName": "SADMIN",
           "SessionTimeout": 300,
@@ -155,7 +152,7 @@
         "MaxTasks": 20,
         "AuthenticationProperties": {
           "UserSpec": "SBL_REMOTE_USER",
-          "TrustToken": "Guest22__Aa",
+          "TrustToken": "${GCM=sStTSiNB+50nAe9RM7MJp3NyxMN3QQjybFDSo0XqsP/FSC2cZUxEMHxAe7tJbgA8tnakFuUmkg==}",
           "SingleSignOn": true,
           "AnonUserName": "SADMIN",
           "SessionTimeout": 300,
@@ -168,7 +165,7 @@
       "RESTAuthenticationProperties": {
         "AnonUserName": "SADMIN",
         "UserSpec": "SBL_REMOTE_USER",
-        "TrustToken": "Guest22__Aa"
+        "TrustToken": "${GCM=sStTSiNB+50nAe9RM7MJp3NyxMN3QQjybFDSo0XqsP/FSC2cZUxEMHxAe7tJbgA8tnakFuUmkg==}"
       },
       "ObjectManager": "EAIObjMgr_enu"
     }
