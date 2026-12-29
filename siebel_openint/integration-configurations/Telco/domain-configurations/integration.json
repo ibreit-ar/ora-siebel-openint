@@ -6,7 +6,7 @@
         "authentication": {
           "basic": {
             "username": "sadmin",
-            "password": "Sadmin22__Aa"
+            "password": "${GCM=pW/FitQW4INmfwLT0q3fXJXOBeoH+nLow0EuCnWLTWuyOsnoJpOz9rwHpl1sXPzXtdnsfQtV3Mk=}"
           }
         }
       },
@@ -16,7 +16,7 @@
           "oidc-client-credentials": {
             "scope": "https://comms-b2c-lab/data",
             "client-id": "35dcb3008fff4eb093a28b6524e0e147",
-            "client-secret": "idcscs-c4c5c110-d472-4e63-93dc-b09b1effc7bc",
+            "client-secret": "${GCM=AuAFidETLTd+uyG1t9TdHnBV9llijVGAAP9H7itaEL3/60a+69Pr74q8cx+wlP0SCrthoWIknVrusfm2FEzPJreKqwrEs6E/b1DVHOqNXggbwnoX3XJB}",
             "identity-uri": "https://idcs-3d129057fdf94349a1161fbd8e0d03bc.identity.oraclecloud.com/oauth2/v1/token",
             "oidc-flow": "user-assertion"
           }
