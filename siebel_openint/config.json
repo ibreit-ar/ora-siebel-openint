@@ -18,7 +18,7 @@
     "KafkaAuthenticationEnabled": "true",
     "KafkaAuthenticationMechanism": "SCRAM-SHA-512",
     "KafkaAuthenticationUser": "siebel-user",
-    "KafkaAuthenticationPassword": "Siebel2026!Seguro",    
+    "KafkaAuthenticationPassword": "${GCM=FN19PV6OLhP/HviH8imnv82p+z6w274IhmVCGOQZgjSlgGxlGqPdf8a4tVA5SDWF8Cr7/QEwJ0WeW/mdsA==}",
     "aieventconfig": {
       "ConfigParam": {
         "NumberOfProducers": "1",
